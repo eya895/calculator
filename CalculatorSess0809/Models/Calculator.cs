@@ -2,8 +2,10 @@
 {
     public class Calculator
     {
-        public int Number1 { get; set; }
-        public int Number2 { get; set; }
-        public int Result { get; set; }
+        public float Number1 { get; set; }
+        public float Number2 { get; set; }
+        public float Result { get; set; }
+        public float CurrResult { get; set; }
+        public string Equation { get; set; }
     }
 }

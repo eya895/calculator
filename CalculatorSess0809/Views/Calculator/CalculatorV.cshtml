@@ -15,13 +15,22 @@
         <label asp-for="Number2">Second Num:</label>
         <input asp-for="Number2" class="form-control" />
     </div>
-    <button type="submit" name="action" value="Sum" class="btn btn-primary">חשב סכום</button>
-    <button type="submit" name="action" value="Difference" class="btn btn-secondary">חשב הפרש</button>
+    <div class="form-group">
+        <label asp-for="Equation">Enter Equation:</label>
+        <input asp-for="Equation" class="form-control" />
+    </div>
+    <button type="submit" name="action" value="Sum" class="btn btn-light">sum</button>
+    <button type="submit" name="action" value="Difference" class="btn btn-light">Difference</button>
+    <button type="submit" name="action" value="multiply" class="btn btn-light">Multiply</button>
+    <button type="submit" name="action" value="divide" class="btn btn-light">Divide</button>
+    <button type="submit" name="action" value="power" class="btn btn-light">Power</button>
+    <button type="submit" name="action" value="root" class="btn btn-light">Root</button>
+    <button type="submit" name="action" value="Equation" class="btn btn-light">Calculate Equation</button>
 </form>
 
 <hr />
 
-@if (Model != null && Model.Result != 0)
+@if (Model != null)
 {
     <h3>The Result Is: @Model.Result</h3>
 }

@@ -1,5 +1,6 @@
-﻿using Microsoft.AspNetCore.Mvc;
-using CalculatorSess0809.Models;
+﻿using CalculatorSess0809.Models;
+using Microsoft.AspNetCore.Mvc;
+using System.Xml.Linq;
 
 namespace MvcCalculatorApp.Controllers
 {
@@ -23,8 +24,27 @@ namespace MvcCalculatorApp.Controllers
             {
                 model.Result = model.Number1 - model.Number2;
             }
+            else if (action == "multiply")
+            {
+                model.Result = model.Number1 * model.Number2;
+            }
+            else if (action == "divide")
+            {
+                model.Result = model.Number1 / model.Number2;
+            }
+            else if(action == "power")
+            {
+                model.Result = (float)Math.Pow(model.Number1, model.Number2);
+            }
+            else if(action == "root")
+            {
+                model.Result = (float)Math.Pow(model.Number1, 1.0 / model.Number2);
+            }
+            else if (action == "Equation")
+            {
 
-            return View("CalculatorV", model);
+            }
+                return View("CalculatorV", model);
         }
     }
 }
