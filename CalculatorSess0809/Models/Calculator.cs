@@ -6,6 +6,9 @@
         public float Number2 { get; set; }
         public float Result { get; set; }
         public float CurrResult { get; set; }
-        public string Equation { get; set; }
+        public string? Equation { get; set; }
+        public string TempEquation { get; set; } = string.Empty;
+        public int startingIndex { get; set; }
+        public int endingIndex { get; set; }
     }
 }
